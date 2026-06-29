@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Energizamos del Eje | Ingeniería Eléctrica</title>
+<style>
+:root{--verde:#00b050;--verde2:#7dff31;--dorado:#ffd64d;--negro:#030503;--gris:#aebbad}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--negro);color:white}a{text-decoration:none;color:inherit}
+header{min-height:100vh;background:radial-gradient(circle at 75% 20%,#1f6b20 0%,transparent 35%),linear-gradient(135deg,#020302,#081208,#111);padding:25px 7%}
+nav{display:flex;justify-content:space-between;align-items:center}.logo{font-size:24px;font-weight:900;color:var(--verde2)}.logo span{color:var(--dorado)}
+.menu a{margin-left:25px;font-weight:bold}.btn{display:inline-block;background:linear-gradient(135deg,var(--verde),#087234);padding:15px 25px;border-radius:40px;font-weight:900;margin:10px 8px;box-shadow:0 0 35px #00b05066}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:90px}
+h1{font-size:70px;line-height:.95;margin:0 0 25px}h2{font-size:45px}.lead{font-size:22px;color:#d6e5d1;line-height:1.5}
+.card{background:rgba(255,255,255,.06);border:1px solid #7dff3133;border-radius:30px;padding:30px;box-shadow:0 30px 90px #000}
+.logoBox{height:420px;border-radius:35px;background:radial-gradient(circle,#80ff28aa,transparent 55%),linear-gradient(145deg,#0b160b,#020302);display:grid;place-items:center;text-align:center;border:1px solid #ffd64d55}
+.logoBox .icon{font-size:110px;color:var(--verde2);text-shadow:0 0 40px var(--verde2)}.logoBox strong{font-size:38px;color:var(--verde2)}.logoBox p{color:var(--dorado);font-size:24px;font-weight:bold}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}.stats div{border:1px solid #7dff3133;border-radius:20px;padding:20px;background:#ffffff0d}.stats strong{font-size:32px;color:var(--dorado)}
+section{padding:90px 7%}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.service{background:#ffffff0d;border:1px solid #7dff3130;border-radius:28px;padding:30px;min-height:260px}.service b{font-size:42px}.service p,.text{color:var(--gris);line-height:1.6}
+.dark{background:#050705}.process{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}.step{background:#ffffff0d;border:1px solid #ffd64d33;border-radius:24px;padding:24px}.step span{color:var(--dorado);font-size:34px;font-weight:900}
+.cta{text-align:center;background:radial-gradient(circle,#00b05033,transparent 45%),#030503}
+form{max-width:720px;margin:30px auto;display:grid;gap:15px}input,select,textarea{padding:17px;border-radius:16px;border:1px solid #7dff3155;background:#000;color:white;font-size:16px}
+footer{text-align:center;padding:45px;background:#010201;color:var(--gris)}.float{position:fixed;right:22px;bottom:22px;z-index:99}
+@media(max-width:850px){.hero,.grid,.process{grid-template-columns:1fr}h1{font-size:42px}.menu{display:none}.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">ENERGIZAMOS <span>DEL EJE</span></div>
+<div class="menu">
+<a href="#servicios">Servicios</a>
+<a href="#clientes">Clientes</a>
+<a href="#contacto">Contacto</a>
+</div>
+</nav>
+
+<div class="hero">
+<div>
+<p style="color:var(--dorado);font-weight:900;letter-spacing:3px">INGENIERÍA ELÉCTRICA PREMIUM</p>
+<h1>Construimos confianza. Energizamos el futuro.</h1>
+<p class="lead">Soluciones eléctricas para constructoras, propiedad horizontal, energía solar, RETIE, redes MT/BT y mantenimiento eléctrico en Armenia, Quindío y el Eje Cafetero.</p>
+<a class="btn" href="https://wa.me/573127076746?text=Hola%20Energizamos%20del%20Eje%2C%20quiero%20solicitar%20una%20cotizaci%C3%B3n" target="_blank">Solicitar cotización</a>
+<a class="btn" href="#servicios">Ver servicios</a>
+
+<div class="stats">
+<div><strong>+15</strong><br>años de experiencia</div>
+<div><strong>RETIE</strong><br>enfoque normativo</div>
+<div><strong>MTC</strong><br>#43105</div>
+</div>
+</div>
+
+<div class="logoBox">
+<div>
+<div class="icon">⚡</div>
+<strong>ENERGIZAMOS</strong>
+<p>DEL EJE</p>
+</div>
+</div>
+</div>
+</header>
+
+<section id="servicios">
+<p style="color:var(--dorado);font-weight:900">PORTAFOLIO</p>
+<h2>Servicios diseñados para proyectos que necesitan respaldo, orden y cumplimiento.</h2>
+<div class="grid">
+<div class="service"><b>⚡</b><h3>Instalaciones eléctricas</h3><p>Salidas, tableros, acometidas, iluminación, canalizaciones, cableado y puesta a tierra.</p></div>
+<div class="service"><b>🏢</b><h3>Propiedad horizontal</h3><p>Mantenimiento preventivo y correctivo para conjuntos, edificios y zonas comunes.</p></div>
+<div class="service"><b>☀️</b><h3>Energía solar</h3><p>Diagnóstico, diseño e instalación de soluciones solares seguras y rentables.</p></div>
+<div class="service"><b>📐</b><h3>Diseño eléctrico</h3><p>Planos, memorias de cálculo, cuadros de carga y diagramas unifilares.</p></div>
+<div class="service"><b>🛡️</b><h3>RETIE y legalizaciones</h3><p>Acompañamiento técnico, documental y normativo para certificaciones.</p></div>
+<div class="service"><b>🔌</b><h3>Redes MT/BT</h3><p>Transformadores, medidores, protecciones, acometidas y subestaciones.</p></div>
+</div>
+</section>
+
+<section class="dark" id="clientes">
+<p style="color:var(--dorado);font-weight:900">CLIENTES OBJETIVO</p>
+<h2>Una empresa preparada para atender obras, administraciones y proyectos solares.</h2>
+<div class="grid">
+<div class="card"><h3>Constructoras</h3><p class="text">Aliado eléctrico para obra nueva, edificios, locales, viviendas y proyectos de alto nivel.</p></div>
+<div class="card"><h3>Propiedad Horizontal</h3><p class="text">Planes de mantenimiento, visitas técnicas, informes y atención prioritaria.</p></div>
+<div class="card"><h3>Energía Solar</h3><p class="text">Evaluación de consumo, ahorro, diseño e instalación técnica segura.</p></div>
+</div>
+</section>
+
+<section>
+<p style="color:var(--dorado);font-weight:900">MÉTODO ENERGIZAMOS</p>
+<h2>Proceso claro para evitar improvisaciones.</h2>
+<div class="process">
+<div class="step"><span>01</span><h3>Diagnóstico</h3><p class="text">Recibimos planos, fotos o necesidad.</p></div>
+<div class="step"><span>02</span><h3>Visita</h3><p class="text">Revisamos condiciones reales.</p></div>
+<div class="step"><span>03</span><h3>Cotización</h3><p class="text">Propuesta clara y profesional.</p></div>
+<div class="step"><span>04</span><h3>Ejecución</h3><p class="text">Trabajo técnico y ordenado.</p></div>
+<div class="step"><span>05</span><h3>Entrega</h3><p class="text">Pruebas, soporte e informe.</p></div>
+</div>
+</section>
+
+<section class="cta" id="contacto">
+<h2>¿Su proyecto merece un contratista que responda?</h2>
+<p class="lead">Solicite una cotización y conversemos sobre su obra, conjunto, empresa o proyecto solar.</p>
+<form id="formulario">
+<input id="nombre" placeholder="Nombre o empresa" required>
+<input id="telefono" placeholder="Teléfono / WhatsApp" required>
+<select id="servicio" required>
+<option value="">Servicio requerido</option>
+<option>Instalación eléctrica</option>
+<option>Propiedad horizontal</option>
+<option>Energía solar</option>
+<option>RETIE / legalización</option>
+<option>Redes MT/BT</option>
+</select>
+<textarea id="mensaje" rows="5" placeholder="Describe brevemente el proyecto" required></textarea>
+<button class="btn" type="submit">Enviar por WhatsApp</button>
+</form>
+</section>
+
+<footer>
+<h3>ENERGIZAMOS DEL EJE</h3>
+<p>Armenia, Quindío · Colombia</p>
+<p>WhatsApp: 312 707 6746 · Correo: energizamosdelejes.a.s@hotmail.com</p>
+<p>Dominio proyectado: energizamosdeleje.com.co</p>
+</footer>
+
+<a class="btn float" href="https://wa.me/573127076746" target="_blank">WhatsApp</a>
+
+<script>
+document.getElementById("formulario").addEventListener("submit",function(e){
+e.preventDefault();
+let n=document.getElementById("nombre").value;
+let t=document.getElementById("telefono").value;
+let s=document.getElementById("servicio").value;
+let m=document.getElementById("mensaje").value;
+let texto=`Hola Energizamos del Eje, quiero solicitar una cotización.%0A%0ANombre: ${n}%0ATeléfono: ${t}%0AServicio: ${s}%0AMensaje: ${m}`;
+window.open("https://wa.me/573127076746?text="+texto,"_blank");
+});
+</script>
+
+</body>
+</html>
